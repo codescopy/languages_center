@@ -217,7 +217,7 @@ export function HomePage() {
                 </p>
                 <div className="flex items-center gap-3">
                   <FaWhatsapp className="text-green-600 text-2xl animate-pulse" />
-                  <a href="https://wa.me/966500000000" target="_blank" rel="noopener noreferrer" className="bg-white text-gray-800 px-5 py-2 rounded-full font-bold hover:bg-gray-100 transition-all transform hover:scale-105 shadow-lg text-sm border border-gray-300">
+                  <a href="#" target="_blank" rel="noopener noreferrer" className="bg-white text-gray-800 px-5 py-2 rounded-full font-bold hover:bg-gray-100 transition-all transform hover:scale-105 shadow-lg text-sm border border-gray-300">
                     راسلنا عبر واتساب
                   </a>
                 </div>
